@@ -19,10 +19,10 @@
 
 ## Токены (`tokens.css`)
 
-Шкалы: `--ts-space-4…96`, `--ts-fs-14…48`, `--ts-radius-s/m/l`, палитра `--ts-gray-*`, `--ts-brand-*`.
-Роли: `--ts-text-primary/secondary/invert/link`, `--ts-bg`, `--ts-surface`, `--ts-border`, `--ts-accent(-hover)`.
+Шкалы: `--ts-space-4…96`, `--ts-fs-14…46`, `--ts-radius-s/m/l`, палитра `--ts-gray-*`, `--ts-brand-*`, `--ts-red-500`, `--ts-green-500`, `--ts-yellow-500`.
+Роли: `--ts-text-primary/secondary/invert/link`, `--ts-bg`, `--ts-surface`, `--ts-border`, `--ts-accent(-hover, -soft)`, `--ts-danger`, `--ts-success`, `--ts-warning`, `--ts-font(-heading)`.
 Раскладка: `--ts-container`, `--ts-gutter`, `--ts-section`. Движение: `--ts-ease-out`, `--ts-dur-press/ui/panel`.
-Значения черновые до утверждения дизайн-системы.
+Значения взяты с текущего сайта, черновые до утверждения дизайн-системы.
 
 ## База (`base.css`)
 
