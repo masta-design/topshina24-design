@@ -20,7 +20,7 @@
 	/* ---------- отзывы: фильтры, порядок, «Показать ещё» ---------- */
 
 	var list = $('[data-prd-list]');
-	var filter = { rating: '', size: '', photo: false, sort: 'likes', limit: START };
+	var filter = { rating: '', photo: false, sort: 'likes', limit: START };
 
 	var ORDER = {
 		likes: function (a, b) { return b.dataset.likes - a.dataset.likes; },
@@ -30,11 +30,10 @@
 	};
 
 	function render() {
-		var active = Boolean(filter.rating || filter.size || filter.photo);
+		var active = Boolean(filter.rating || filter.photo);
 		var all = $$('[data-prd-review]', list).sort(ORDER[filter.sort]);
 		var fit = all.filter(function (el) {
 			return (!filter.rating || el.dataset.rating === filter.rating) &&
-				(!filter.size || el.dataset.size === filter.size) &&
 				(!filter.photo || 'photo' in el.dataset);
 		});
 		all.forEach(function (el) {
@@ -47,7 +46,6 @@
 		});
 
 		$$('[data-prd-rating]').forEach(function (b) { press(b, b.dataset.prdRating === filter.rating); });
-		$$('[data-prd-size]').forEach(function (b) { press(b, b.dataset.prdSize === filter.size); });
 		press($('[data-prd-withphoto]'), filter.photo);
 
 		var found = $('[data-prd-found]');
@@ -232,9 +230,8 @@
 			var tools = $('[data-prd-tools]');
 			if (tools.getBoundingClientRect().top > innerHeight * 0.7) tools.scrollIntoView({ behavior: scrollMode() });
 		}
-		else if ((el = hit('size'))) setFilter({ size: el.dataset.prdSize });
 		else if (hit('withphoto')) setFilter({ photo: !filter.photo });
-		else if (hit('reset')) setFilter({ rating: '', size: '', photo: false });
+		else if (hit('reset')) setFilter({ rating: '', photo: false });
 		else if (hit('showmore')) showMore(e.detail === 0);
 		else if (hit('collapse')) collapse();
 		else if ((el = hit('more'))) {

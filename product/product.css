@@ -127,20 +127,14 @@
 
 /* фильтры и порядок */
 .prd-tools { display: flex; flex-wrap: wrap; align-items: center; gap: var(--ts-space-12); scroll-margin-top: var(--ts-space-24); }
-.prd-seg { display: flex; gap: var(--ts-space-8); padding: var(--ts-space-4); border-radius: 16px; background: var(--ts-surface); }
-.prd-seg button, .prd-chip {
+.prd-chip {
 	flex-shrink: 0;
-	height: 36px;
 	padding-inline: var(--ts-space-16);
 	border: 0;
-	border-radius: var(--ts-radius-m);
-	background: none;
 	font-size: var(--ts-fs-14); line-height: 1.25rem;
 	font-weight: 500;
 	white-space: nowrap;
 }
-.prd-seg button:hover { color: var(--ts-accent); }
-.prd-seg button[aria-pressed="true"] { background: var(--ts-bg); box-shadow: 0 1px 3px rgb(0 0 0 / .1), 0 1px 2px -1px rgb(0 0 0 / .1); }
 .prd-chip, .prd-sort select { height: 44px; border-radius: var(--ts-radius-m); background-color: var(--ts-surface); }
 .prd-chip:hover { background: var(--ts-border); }
 .prd-chip[aria-pressed="true"] { background: var(--ts-accent); color: var(--ts-text-invert); }
@@ -209,8 +203,6 @@
 	.prd-review { padding-block: var(--ts-space-24); }
 }
 @container reviews (max-width: 520px) {
-	.prd-seg { width: 100%; }
-	.prd-seg button { flex: 1 0 auto; }
 	.prd-more .prd-btn { width: 100%; }
 }
 
