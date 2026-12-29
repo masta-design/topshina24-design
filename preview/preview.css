@@ -1,0 +1,17 @@
+/* Только для превью: эмулирует базу шаблона платформы (docs/platform.md в корне проекта),
+   чтобы конфликты наших стилей с ней были видны сразу. В вёрстку не переносится.
+   Подключается на страницах в блоке <!-- preview-only -->. */
+
+body { margin: 0; min-width: 360px; }
+
+/* Заглушки шапки и подвала шаблона */
+.preview-stub {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 72px;
+	background: repeating-linear-gradient(135deg, #f1f2f4 0 12px, #e8eaed 12px 24px);
+	color: #6b7079;
+	font: 500 13px/1.4 system-ui, sans-serif;
+}
+footer.preview-stub { min-height: 200px; }
