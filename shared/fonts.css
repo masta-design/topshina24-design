@@ -1,0 +1,7 @@
+/* Шрифты сайта. PT Root UI — ParaType, открытая лицензия SIL OFL (https://scripts.sil.org/OFL).
+   Файлов Supermolot в репозитории нет: лицензия не подтверждена. Без них заголовки идут жирным PT Root UI. */
+@font-face { font-family: 'PT Root UI'; font-weight: 400; font-display: swap; src: url('fonts/pt-root-ui_regular.woff2') format('woff2'), url('fonts/pt-root-ui_regular.woff') format('woff'); }
+@font-face { font-family: 'PT Root UI'; font-weight: 500; font-display: swap; src: url('fonts/pt-root-ui_medium.woff2') format('woff2'), url('fonts/pt-root-ui_medium.woff') format('woff'); }
+@font-face { font-family: 'PT Root UI'; font-weight: 700; font-display: swap; src: url('fonts/pt-root-ui_bold.woff2') format('woff2'), url('fonts/pt-root-ui_bold.woff') format('woff'); }
+@font-face { font-family: Supermolot; font-weight: 400; font-display: swap; src: url('fonts/Supermolot-Regular.woff') format('woff'); }
+@font-face { font-family: Supermolot; font-weight: 700; font-display: swap; src: url('fonts/Supermolot-Bold.woff') format('woff'); }

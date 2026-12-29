@@ -5,3 +5,5 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+# Supermolot: лицензия не подтверждена, в публичный репозиторий не отдаём (PT Root UI — открытая лицензия OFL)
+shared/fonts/Supermolot*
