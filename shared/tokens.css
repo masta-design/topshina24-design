@@ -38,8 +38,8 @@
 	--ts-gray-500: #707070;
 	--ts-gray-900: #001612;
 	--ts-brand-50: #e4fffa;
-	--ts-brand-400: #29a7ac;
 	--ts-brand-500: #0f7f83;
+	--ts-brand-600: #055f62;
 	--ts-red-500: #f62434;
 	--ts-green-500: #33b527;
 	--ts-yellow-500: #ffa717;
@@ -62,7 +62,7 @@
 	--ts-surface: var(--ts-gray-50);
 	--ts-border: var(--ts-gray-200);
 	--ts-accent: var(--ts-brand-500);
-	--ts-accent-hover: var(--ts-brand-400);
+	--ts-accent-hover: var(--ts-brand-600);
 	--ts-accent-soft: var(--ts-brand-50);
 	--ts-danger: var(--ts-red-500);
 	--ts-success: var(--ts-green-500);

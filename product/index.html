@@ -766,7 +766,13 @@ section.mt-3\.5 .swiper:not(.slider-products) .swiper-slide { width: max(255px, 
 				</div>
 				<p class="prd-field__error" data-prd-fileerror hidden></p>
 			</div>
-			<button class="prd-btn prd-btn--l" type="submit">Отправить отзыв</button>
+			<!-- Согласие: текст и ссылки сайт хранит в настройках (getPrivacyPolicy), компонент ThePrivacyPolicy — тот же, что в корзине -->
+			<label class="prd-agree">
+				<input type="checkbox" name="agree" value="1">
+				<span class="prd-agree__box"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M6.667 17.333 12 22.667 25.333 9.333"/></svg></span>
+				<span class="prd-agree__text">Я&nbsp;согласен с&nbsp;<a href="https://topshina24.ru/polzsogl/" target="_blank" rel="noopener">пользовательским соглашением</a>, <a href="https://topshina24.ru/personal/" target="_blank" rel="noopener">политикой в&nbsp;отношении обработки персональных данных</a> и&nbsp;даю разрешение на&nbsp;обработку персональных данных</span>
+			</label>
+			<button class="prd-btn prd-btn--l" type="submit" disabled>Отправить отзыв</button>
 			<p class="prd-form__note">Отзыв появится на&nbsp;сайте после&nbsp;проверки менеджером</p>
 		</form>
 

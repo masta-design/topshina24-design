@@ -139,7 +139,13 @@
 	var done = $('[data-prd-done]');
 	var files = [];  // [{ url, name }]
 
+	/* как в корзине сайта: без согласия кнопка отправки неактивна */
+	function syncAgree() {
+		$('[type="submit"]', form).disabled = !form.elements.agree.checked;
+	}
+
 	function openForm() {
+		syncAgree();
 		form.hidden = false;
 		done.hidden = true;
 		dialog.setAttribute('aria-labelledby', 'form-title');
@@ -288,6 +294,7 @@
 
 	document.addEventListener('change', function (e) {
 		if (e.target.matches('[data-prd-sort]')) setFilter({ sort: e.target.value });
+		if (e.target.name === 'agree') syncAgree();
 		if (e.target.name === 'rating') {
 			$('[data-prd-word]').textContent = e.target.dataset.word;
 			setError('rating', '');
@@ -317,6 +324,7 @@
 		// здесь отправка на сервер; отзыв публикуется после проверки менеджером
 		addOwnReview();
 		form.reset();
+		syncAgree();
 		files = [];
 		drawPreviews();
 		$('[data-prd-word]').textContent = '';
